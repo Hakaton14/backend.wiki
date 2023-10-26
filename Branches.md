@@ -1,4 +1,4 @@
-### [на стр. 1 - главная](https://github.com/Hakaton14/backend/wiki)
+_[на стр. 1 - главная](https://github.com/Hakaton14/backend/wiki)_
 
 ***
 
@@ -17,4 +17,4 @@
 
 ***
 
-### [на стр. 3 - история](https://github.com/Hakaton14/backend/wiki/Versioning)
+_[на стр. 3 - история](https://github.com/Hakaton14/backend/wiki/Versioning)_

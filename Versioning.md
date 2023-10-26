@@ -1,7 +1,3 @@
-_[на стр. 2 - ветки](https://github.com/Hakaton14/backend/wiki/Branches)_
-
-***
-
 # UPDATE 0.2.1 (2023.10.26)
 
 - изменена ER диаграмма с аннотацией по Мартину

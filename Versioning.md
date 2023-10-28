@@ -21,7 +21,7 @@
 - модели баз данных обновлены в соответствии с крайними версиями эскизов
 - обновлена ER диаграмма
 
-![Database ER diagram (Hakaton T#14)](https://github.com/Hakaton14/backend/assets/36377190/cc7e9b5a-7db0-4a7c-b2c8-b2115c1409e8)
+![Database ER diagram (Hakaton T#14)](https://github.com/Hakaton14/backend/assets/36377190/7f9c56af-92c3-4679-9ed6-35d1cb16ac7b)
 
 # UPDATE 0.2.0 (2023.10.25)
 

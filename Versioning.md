@@ -1,6 +1,6 @@
 # Update 0.6.0 (2023.10.30)
 - подготовлен CI/CD раннер и воркфлоу
-- проект добавлена на сервер: http://hr-praktikum.servebeer.com/
+- проект добавлена на сервер: https://hr-praktikum.servebeer.com/
 - получен SSL сертификат
 
 # Update 0.5.0 (2023.10.29)

@@ -1,7 +1,11 @@
 # РЕЗУЛЬТАТЫ ХАКАТОНА (2023.11.03)
 - Команда №14 заняла 1е место 🥇
 - [Кирилл](https://github.com/TheSuncatcher222) занял 1е место в номинации "Лучший backend разработчик" 🥇
-- проект перенесен на личный сервер: https://hr-praktikum.webtm.ru/
+- Проект перенесен на личный сервер: https://hr-praktikum.webtm.ru/, документация: https://hr-praktikum.webtm.ru/api/v1/schema/swagger-ui/
+
+| RUS | ENG | RUS | ENG |
+|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
+| ![Свидунович Кирилл (rus)](https://github.com/Hakaton14/.github/assets/36377190/5dac64b3-7032-43fc-93b8-0a5764849c36) | ![Свидунович Кирилл (eng)](https://github.com/Hakaton14/.github/assets/36377190/415eedc5-e7f4-4133-abdd-82e4f34da6ee) | ![Свидунович Кирилл (rus) - номинация](https://github.com/Hakaton14/.github/assets/36377190/4ffbf77b-2112-4bc6-a6cb-22bc0201c984) | ![Свидунович Кирилл (eng) - номинация](https://github.com/Hakaton14/.github/assets/36377190/8106f4e2-8d83-43cf-8530-02b6e1245368) |
 
 # Update 0.6.0 (2023.10.30)
 - подготовлен CI/CD раннер и воркфлоу
